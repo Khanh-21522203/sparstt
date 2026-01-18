@@ -1,0 +1,10 @@
+[package]
+name = "sparstt-client"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tonic = "0.14.2"
+rand = "0.10.0-rc.6"
+sparstt-core = { version = "0.1.0", path = "../sparstt-core" }
+sparstt-executor = { version = "0.1.0", path = "../sparstt-executor" }

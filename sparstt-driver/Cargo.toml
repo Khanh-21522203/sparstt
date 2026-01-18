@@ -1,0 +1,15 @@
+[package]
+name = "sparstt-driver"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.49.0", features = ["full"] }
+uuid = { version = "1.19.0", features = ["v4", "serde"] }
+tonic = "0.14.2"
+tokio-stream = "0.1.18"
+serde = { version = "1.0.228", features = ["derive"] }
+sparstt-core = { version = "0.1.0", path = "../sparstt-core" }
+
+[build-dependencies]
+tonic-build = "0.12"
